@@ -1,0 +1,39 @@
+describe any 3 apps u have created in class(what is App and what i learned there)
+Ans:
+1.Movie app:infinite scrolling,debouncing
+2.notes app:crud(create,read,update,delete) operation
+3.products app(inventery app):routing
+
+min 25 words(no long sentence)
+answers should include why(utilization)
+
+Routing:
+1.Routing is used to navigate between different pages of a website.
+2.In React, we use React Router DOM for routing.
+
+Global state management:
+1.It is used to manage and share data across different components.
+2.It avoids passing the same data through multiple components (prop drilling).
+3.In React, we can use Context API or Zustand.
+
+notification:
+1.Notifications are used to display messages to users after performing an action.
+2.They inform users whether an operation was successful or failed.
+3.In React, we can use React Toastify.
+
+pagination:
+1.Pagination divides large amounts of data into smaller pages.
+2.It makes data easier to view and manage.
+3.It improves performance when handling large datasets.
+
+API:
+1.API full form is Application programming interface.
+2.It allows two software applications to communicate with each other.
+
+supabase:
+1.Supabase is an open-source backend platform.
+2.It provides a database to store application data.
+
+authentication system:
+1.Authentication is the process of verifying a user's identity.
+2.It allows registered users to log in securely.
